@@ -34,6 +34,12 @@ function App() {
         {error && <p className="error" role="alert">{error}</p>}
         {me !== undefined && <Page me={me} setMe={setMe} slug={slug} />}
       </main>
+      {Page === AdminPage && (
+        <footer>
+          <a href="https://docs.google.com/document/d/14LwyYhjMcn0_U4AUUocQ9sXx9K6HlNpLl5V1xIxYUgM/edit?tab=t.0#heading=h.bnfcl7l4b62t" target="_blank" rel="noreferrer">Техническое задание</a>
+          <a href="https://github.com/zombieserv/ipanema-booking" target="_blank" rel="noreferrer">Исходный код на GitHub</a>
+        </footer>
+      )}
     </>
   )
 }
